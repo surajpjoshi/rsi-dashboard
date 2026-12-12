@@ -5,13 +5,13 @@ NSE:LGEINDIA,IPO
 NSE:MTARTECH,1M-niftypsubank-Top-1
 NSE:PARAS,1M-niftypsubank-Top-2
 NSE:ZENTEC,1M-niftypsubank-Top-3
-NSE:BEML,1M-niftypsubank-Top-4
+NSE:HAL,1M-niftypsubank-Top-4
 NSE:DATAPATTNS,1M-niftypsubank-Top-5
-NSE:BANKINDIA,1M-niftyhealthcare-Top-1
-NSE:MAHABANK,1M-niftyhealthcare-Top-2
-NSE:CENTRALBK,1M-niftyhealthcare-Top-3
-NSE:PNB,1M-niftyhealthcare-Top-4
-NSE:BANKBARODA,1M-niftyhealthcare-Top-5
+NSE:MAXHEALTH,1M-niftyhealthcare-Top-1
+NSE:FORTIS,1M-niftyhealthcare-Top-2
+NSE:GLENMARK,1M-niftyhealthcare-Top-3
+NSE:LAURUSLABS,1M-niftyhealthcare-Top-4
+NSE:DIVISLAB,1M-niftyhealthcare-Top-5
 NSE:MAHABANK,3M-niftypsubank-Top-1
 NSE:PNB,3M-niftypsubank-Top-2
 NSE:BANKINDIA,3M-niftypsubank-Top-3
@@ -19,9 +19,9 @@ NSE:BANKBARODA,3M-niftypsubank-Top-4
 NSE:UNIONBANK,3M-niftypsubank-Top-5
 NSE:LAURUSLABS,3M-niftyhealthcare-Top-1
 NSE:DIVISLAB,3M-niftyhealthcare-Top-2
-NSE:GLENMARK,3M-niftyhealthcare-Top-3
-NSE:PPLPHARMA,3M-niftyhealthcare-Top-4
-NSE:DRREDDY,3M-niftyhealthcare-Top-5
+NSE:PPLPHARMA,3M-niftyhealthcare-Top-3
+NSE:GLENMARK,3M-niftyhealthcare-Top-4
+NSE:MANKIND,3M-niftyhealthcare-Top-5
 NSE:LAURUSLABS,6M-niftypharma-Top-1
 NSE:DIVISLAB,6M-niftypharma-Top-2
 NSE:PPLPHARMA,6M-niftypharma-Top-3
@@ -44,24 +44,24 @@ NSE:WOCKPHARMA,YTD-niftypharma-Top-4
 NSE:AUROPHARMA,YTD-niftypharma-Top-5
 NSE:HEGAM,Nifty Smallcap 250-TOP-1
 NSE:IGIL,Nifty Smallcap 250-TOP-2
-NSE:WELSPUNLIV,Nifty Smallcap 250-TOP-3
+NSE:THELEELA,Nifty Smallcap 250-TOP-3
 NSE:FORCEMOT,Nifty Smallcap 250-TOP-4
-NSE:THELEELA,Nifty Smallcap 250-TOP-5
+NSE:WELSPUNLIV,Nifty Smallcap 250-TOP-5
 NSE:NAVINFLUOR,Nifty Smallcap 250-TOP-6
-NSE:PVRINOX,Nifty Smallcap 250-TOP-7
-NSE:ZENSARTECH,Nifty Smallcap 250-TOP-8
-NSE:COHANCE,Nifty Smallcap 250-TOP-9
-NSE:SUNTV,Nifty Smallcap 250-TOP-10
+NSE:COHANCE,Nifty Smallcap 250-TOP-7
+NSE:PVRINOX,Nifty Smallcap 250-TOP-8
+NSE:ZENSARTECH,Nifty Smallcap 250-TOP-9
+NSE:CYIENT,Nifty Smallcap 250-TOP-10
 NSE:IGIL,Nifty-500-Top-1
-NSE:WELSPUNLIV,Nifty-500-Top-2
-NSE:LAURUSLABS,Nifty-500-Top-3
-NSE:FORCEMOT,Nifty-500-Top-4
-NSE:THELEELA,Nifty-500-Top-5
+NSE:THELEELA,Nifty-500-Top-2
+NSE:FORCEMOT,Nifty-500-Top-3
+NSE:LAURUSLABS,Nifty-500-Top-4
+NSE:WELSPUNLIV,Nifty-500-Top-5
 NSE:NAVINFLUOR,Nifty-500-Top-6
 NSE:DIVISLAB,Nifty-500-Top-7
-NSE:PVRINOX,Nifty-500-Top-8
-NSE:LTTS,Nifty-500-Top-9
-NSE:ZENSARTECH,Nifty-500-Top-10
+NSE:COHANCE,Nifty-500-Top-8
+NSE:MAHABANK,Nifty-500-Top-9
+NSE:LTTS,Nifty-500-Top-10
 E2E,
 SUDEEPPHRM,
 AEROFLEX,
