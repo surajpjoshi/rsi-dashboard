@@ -4,19 +4,19 @@ NSE:DHOOTTRANS,IPO
 NSE:LGEINDIA,IPO
 NSE:BIOCON,1M-niftyhealthcare-Top-1
 NSE:GLENMARK,1M-niftyhealthcare-Top-2
-NSE:SUNPHARMA,1M-niftyhealthcare-Top-3
-NSE:FORTIS,1M-niftyhealthcare-Top-4
-NSE:DIVISLAB,1M-niftyhealthcare-Top-5
-NSE:SAILIFE,1M-niftypharma-Top-1
-NSE:BIOCON,1M-niftypharma-Top-2
+NSE:FORTIS,1M-niftyhealthcare-Top-3
+NSE:SUNPHARMA,1M-niftyhealthcare-Top-4
+NSE:PPLPHARMA,1M-niftyhealthcare-Top-5
+NSE:POLYMED,1M-niftypharma-Top-1
+NSE:COHANCE,1M-niftypharma-Top-2
 NSE:JUBLPHARMA,1M-niftypharma-Top-3
-NSE:POLYMED,1M-niftypharma-Top-4
-NSE:COHANCE,1M-niftypharma-Top-5
+NSE:BIOCON,1M-niftypharma-Top-4
+NSE:SAILIFE,1M-niftypharma-Top-5
 NSE:GLENMARK,3M-niftyhealthcare-Top-1
 NSE:DIVISLAB,3M-niftyhealthcare-Top-2
 NSE:PPLPHARMA,3M-niftyhealthcare-Top-3
 NSE:LAURUSLABS,3M-niftyhealthcare-Top-4
-NSE:SUNPHARMA,3M-niftyhealthcare-Top-5
+NSE:SYNGENE,3M-niftyhealthcare-Top-5
 NSE:GLENMARK,3M-niftypharma-Top-1
 NSE:DIVISLAB,3M-niftypharma-Top-2
 NSE:PPLPHARMA,3M-niftypharma-Top-3
@@ -24,44 +24,44 @@ NSE:LAURUSLABS,3M-niftypharma-Top-4
 NSE:SUNPHARMA,3M-niftypharma-Top-5
 NSE:DIVISLAB,6M-niftypharma-Top-1
 NSE:LAURUSLABS,6M-niftypharma-Top-2
-NSE:GLENMARK,6M-niftypharma-Top-3
-NSE:PPLPHARMA,6M-niftypharma-Top-4
+NSE:PPLPHARMA,6M-niftypharma-Top-3
+NSE:GLENMARK,6M-niftypharma-Top-4
 NSE:GLAND,6M-niftypharma-Top-5
-NSE:DIVISLAB,6M-niftyhealthcare-Top-1
-NSE:LAURUSLABS,6M-niftyhealthcare-Top-2
-NSE:GLENMARK,6M-niftyhealthcare-Top-3
-NSE:PPLPHARMA,6M-niftyhealthcare-Top-4
-NSE:AUROPHARMA,6M-niftyhealthcare-Top-5
-NSE:MTARTECH,YTD-niftyindiadefence-Top-1
-NSE:PARAS,YTD-niftyindiadefence-Top-2
-NSE:UNIMECH,YTD-niftyindiadefence-Top-3
-NSE:DATAPATTNS,YTD-niftyindiadefence-Top-4
-NSE:ASTRAMICRO,YTD-niftyindiadefence-Top-5
-NSE:LAURUSLABS,YTD-niftypharma-Top-1
-NSE:DIVISLAB,YTD-niftypharma-Top-2
-NSE:GLAND,YTD-niftypharma-Top-3
-NSE:GLENMARK,YTD-niftypharma-Top-4
-NSE:AUROPHARMA,YTD-niftypharma-Top-5
+NSE:COFORGE,6M-niftyit-Top-1
+NSE:TECHM,6M-niftyit-Top-2
+NSE:PERSISTENT,6M-niftyit-Top-3
+NSE:HCLTECH,6M-niftyit-Top-4
+NSE:TCS,6M-niftyit-Top-5
+NSE:ASHOKLEY,YTD-nifty200-Top-1
+NSE:NATIONALUM,YTD-nifty200-Top-2
+NSE:SHRIRAMFIN,YTD-nifty200-Top-3
+NSE:VEDL,YTD-nifty200-Top-4
+NSE:APLAPOLLO,YTD-nifty200-Top-5
+NSE:SHRIRAMFIN,YTD-nifty50-Top-1
+NSE:SBIN,YTD-nifty50-Top-2
+NSE:EICHERMOT,YTD-nifty50-Top-3
+NSE:TATASTEEL,YTD-nifty50-Top-4
+NSE:HINDALCO,YTD-nifty50-Top-5
 NSE:FORCEMOT,Nifty Smallcap 250-TOP-1
 NSE:ATHERENERG,Nifty Smallcap 250-TOP-2
-NSE:SAILIFE,Nifty Smallcap 250-TOP-3
-NSE:NAVINFLUOR,Nifty Smallcap 250-TOP-4
-NSE:IGIL,Nifty Smallcap 250-TOP-5
-NSE:HEGAM,Nifty Smallcap 250-TOP-6
+NSE:IGIL,Nifty Smallcap 250-TOP-3
+NSE:SAILIFE,Nifty Smallcap 250-TOP-4
+NSE:HEGAM,Nifty Smallcap 250-TOP-5
+NSE:PPLPHARMA,Nifty Smallcap 250-TOP-6
 NSE:CRAFTSMAN,Nifty Smallcap 250-TOP-7
-NSE:PPLPHARMA,Nifty Smallcap 250-TOP-8
+NSE:ANGELONE,Nifty Smallcap 250-TOP-8
 NSE:ACUTAAS,Nifty Smallcap 250-TOP-9
-NSE:THELEELA,Nifty Smallcap 250-TOP-10
+NSE:NAVINFLUOR,Nifty Smallcap 250-TOP-10
 NSE:FORCEMOT,Nifty-500-Top-1
 NSE:ATHERENERG,Nifty-500-Top-2
 NSE:GLENMARK,Nifty-500-Top-3
-NSE:SAILIFE,Nifty-500-Top-4
-NSE:DIVISLAB,Nifty-500-Top-5
-NSE:NAVINFLUOR,Nifty-500-Top-6
-NSE:IGIL,Nifty-500-Top-7
-NSE:LTTS,Nifty-500-Top-8
-NSE:APLLTD,Nifty-500-Top-9
-NSE:CRAFTSMAN,Nifty-500-Top-10
+NSE:IGIL,Nifty-500-Top-4
+NSE:SAILIFE,Nifty-500-Top-5
+NSE:DIVISLAB,Nifty-500-Top-6
+NSE:PPLPHARMA,Nifty-500-Top-7
+NSE:APLLTD,Nifty-500-Top-8
+NSE:CRAFTSMAN,Nifty-500-Top-9
+NSE:ANGELONE,Nifty-500-Top-10
 E2E,
 SUDEEPPHRM,
 AEROFLEX,
